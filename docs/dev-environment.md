@@ -24,6 +24,7 @@ Use the WSL path for development commands.
 - `.venv` Python version checked on 2026-06-29: Python 3.12.3.
 - This directory was not a Git repository when the initial implementation was created.
 - Git repository initialized on 2026-07-02 with main as the initial branch.
+- GitHub remote created on 2026-07-02: https://github.com/S5-001481/bilibili-availability-checker
 - Playwright Python package and Chromium were installed on 2026-06-29.
 - Playwright browsers are installed inside the project `.venv` using `PLAYWRIGHT_BROWSERS_PATH=0`.
 - `python -m playwright install-deps chromium` was run on Ubuntu to install Chromium system libraries.
